@@ -1,8 +1,10 @@
 {
   "enabled": true,
   "mode": "allow",
-  "allowed": ["IOS-3CST-BMU5"],
+  "allowed": [""],
   "blocked": [],
+  "blocked_message": "Your method is not active. Contact us on Telegram.",
+  "blocked_message_bn": "আপনার মেথড চালু নেই টেলিগ্রামে যোগাযোগ করুন",
   "message": "",
   "message_bn": "",
   "user_messages": {}
