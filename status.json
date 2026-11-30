@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "mode": "allow",
+  "allowed": [""],
+  "blocked": [],
+  "message": "",
+  "message_bn": "",
+  "user_messages": {}
+}
