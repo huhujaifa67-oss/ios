@@ -3,7 +3,7 @@
   "mode": "allow",
   "allowed": ["IOS-3CST-BMU5"],
   "blocked": [],
-  "message": "✰ আপনার মেথড চালু নেই যোগাযোগ করুন: নিচের ⇩ Telegram বাটন চাপুন.",
+  "message": "",
   "message_bn": "",
   "user_messages": {}
 }
