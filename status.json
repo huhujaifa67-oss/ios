@@ -2,7 +2,7 @@
   "enabled": true,
   "mode": "allow",
   "allowed": ["IOS-3PNQ-MLLN","IOS-B47W-PHTR", "IOS-NWY6-F9HS"],
-  "blocked": [],
+  "blocked": ["IOS-NWY6-F9HS"],
   "blocked_message": "Your method is not active. Contact us on Telegram.",
   "blocked_message_bn": "আপনার মেথড চালু নেই টেলিগ্রামে যোগাযোগ করুন",
   "message": "",
