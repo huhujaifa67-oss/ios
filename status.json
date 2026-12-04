@@ -1,8 +1,8 @@
 {
   "enabled": true,
   "mode": "allow",
-  "allowed": ["IOS-3PNQ-MLLN","IOS-B47W-PHTR","IOS-JMUB-HF4A"],
-  "blocked": ["IOS-3PNQ-MLLN"],
+  "allowed": ["IOS-3PNQ-MLLN","IOS-B47W-PHTR","IOS-JMUB-HF4A","IOS-472P-N9MN"],
+  "blocked": [],
   "blocked_message": "To activate your method, send the ID in the method to the Telegram bot",
   "blocked_message_bn": "আপনার মেথড চালু করতে, মেথডে থাকা আইডি টা টেলিগ্রাম বটে পাঠান",
   "message": "",
