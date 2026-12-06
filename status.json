@@ -1,13 +1,20 @@
 {
   "enabled": true,
   "mode": "allow",
-  "allowed": ["IOS-H93W-ZLDH", "IOS-BDJU-468V"],
+  "allowed": [
+    "IOS-H93W-ZLDH",
+    "IOS-BDJU-468V",
+    "IOS-2G59-BBR2"
+  ],
   "blocked": [],
   "blocked_message": "To activate your method, send the ID in the method to the Telegram bot",
   "blocked_message_bn": "আপনার মেথড চালু করতে, মেথডে থাকা আইডি টা টেলিগ্রাম বটে পাঠান",
   "message": "",
   "message_bn": "",
   "user_messages": {
-    "IOS-H93W-ZLDH": { "en": "Your access is active.", "bn": "আপনার অ্যাক্সেস চালু আছে।" }
+    "IOS-H93W-ZLDH": {
+      "en": "Your access is active.",
+      "bn": "আপনার অ্যাক্সেস চালু আছে।"
+    }
   }
 }
