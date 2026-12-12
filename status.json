@@ -10,7 +10,7 @@
   "blocked_message": "To activate your method, send the ID in the method to the Telegram bot",
   "blocked_message_bn": "আপনার মেথড চালু করতে, মেথডে থাকা আইডি টা টেলিগ্রাম বটে পাঠান",
   "message": "",
-  "message_bn": "",
+  "message_bn": "Offline আসার সমস্যা টি সমাধান করার চেষ্টা করবো খুব দ্রুত",
   "user_messages": {
     "IOS-H93W-ZLDH": {
       "en": "Your access is active.",
