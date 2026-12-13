@@ -8,13 +8,13 @@
   ],
   "blocked": [],
   "blocked_message": "To activate your method, send the ID in the method to the Telegram bot",
-  "blocked_message_bn": "আপনার মেথড চালু করতে, মেথডে থাকা আইডি টা টেলিগ্রাম বটে পাঠান",
-  "message": "The offline issue in the method has been fixed, now everything is working fine, you can use it.",
-  "message_bn": "মেথডে Offline আসার সমস্যা সমাধান করা হয়েছে, এখন সব কিছু ঠিক আছে ব্যবহার করতে পারেন",
+  "blocked_message_bn": "আপনার মেথড চালু করতে, মেথডে থাকা আইডি টি টেলিগ্রাম বটে পাঠান",
+  "message": "",
+  "message_bn": "",
   "user_messages": {
     "": {
-      "en": "Your access is active.",
-      "bn": "আপনার অ্যাক্সেস চালু আছে।"
+      "en": "",
+      "bn": ""
     }
   }
 }
